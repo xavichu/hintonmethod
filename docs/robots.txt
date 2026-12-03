@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xavichu.github.io/hintonmethod/sitemap.xml

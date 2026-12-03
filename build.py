@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera la web de promoción de Hinton Method (GitHub Pages), en inglés con versión española en /es/.
 
-Uso: python3 build.py  →  escribe el sitio en ./site
+Uso: python3 build.py  →  escribe el sitio en ./docs
 Editar CONFIG para el proveedor (pt) de App Store Connect, el dominio y GoatCounter.
 Los textos están en content.py (EN y ES, mismas claves); los estilos, en style.css.
 """
@@ -10,7 +10,7 @@ from pathlib import Path
 from content import UI, HOME, ARTICLES, PAGES
 
 ROOT = Path(__file__).parent
-OUT = ROOT / "site"
+OUT = ROOT / "docs"  # GitHub Pages publica desde /docs
 
 CONFIG = {
     "base": "https://xavichu.github.io/hintonmethod/",

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo visualizar un teseracto (sin volverte loco) · Hinton Method</title>
+<meta name="description" content="Un método paso a paso para imaginar el hipercubo de cuatro dimensiones: constrúyelo desde un punto, cuenta sus partes y mira cómo un cubo se convierte en el otro.">
+<link rel="canonical" href="https://xavichu.github.io/hintonmethod/es/learn/como-visualizar-un-teseracto.html"><link rel="alternate" hreflang="en" href="https://xavichu.github.io/hintonmethod/learn/how-to-visualize-a-tesseract.html"><link rel="alternate" hreflang="es" href="https://xavichu.github.io/hintonmethod/es/learn/como-visualizar-un-teseracto.html"><link rel="alternate" hreflang="x-default" href="https://xavichu.github.io/hintonmethod/learn/how-to-visualize-a-tesseract.html">
+<meta name="apple-itunes-app" content="app-id=6826520635">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Hinton Method">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Cómo visualizar un teseracto (sin volverte loco) · Hinton Method"><meta property="og:description" content="Un método paso a paso para imaginar el hipercubo de cuatro dimensiones: constrúyelo desde un punto, cuenta sus partes y mira cómo un cubo se convierte en el otro.">
+<meta property="og:url" content="https://xavichu.github.io/hintonmethod/es/learn/como-visualizar-un-teseracto.html"><meta property="og:image" content="https://xavichu.github.io/hintonmethod/assets/og-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5ead8">
+<link rel="icon" href="../../assets/favicon.png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<style>:root{--bg:#f5ead8;--card:#ecdfc8;--ink:#231a12;--muted:#6b5b4b;--accent:#8b4513;--accent2:#5f7a4a;--line:#d8c6a8;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+--sans:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans)}
+a{color:var(--accent)}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:600}
+.brand img{width:34px;height:34px;border-radius:8px}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:36px 0 56px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-size:13px;font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:.2em 0 .45em}
+h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:22px}
+.lede{font-size:20px;color:var(--muted);max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;border-radius:14px;padding:13px 22px;font-weight:600;font-size:17px}
+.btn:hover{background:var(--accent)}.btn svg{width:20px;height:20px;fill:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.alt:hover{border-color:var(--accent);color:var(--accent)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 10px}
+.small{font-size:14px;color:var(--muted)}
+.phone{border-radius:34px;border:10px solid #1c1510;box-shadow:0 24px 60px rgba(60,35,10,.22);overflow:hidden;background:#000;max-width:300px;margin:auto}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border-radius:22px;padding:22px}
+.card .phone{max-width:220px;border-width:7px;border-radius:26px;margin-bottom:18px}
+.tag{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.1em}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.price ul{padding-left:1.1em;margin:.4em 0}
+.price .card.paid{background:var(--ink);color:#f5ead8}.price .card.paid .tag{color:#e2a36b}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}
+.learn a.card{display:block;text-decoration:none;color:var(--ink)}.learn a.card:hover{outline:2px solid var(--accent)}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--muted);margin-right:16px}
+article{max-width:720px;margin:0 auto;padding:20px 22px 60px}
+article h1{font-size:clamp(32px,5vw,46px)}article h2{font-size:28px;margin-top:1.4em}
+.rule{background:var(--card);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:24px 0}
+.rule b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}@media (max-width:520px){table{font-size:12.5px;display:block;overflow-x:auto}td,th{padding:6px 4px}}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+.appbox{display:flex;gap:16px;align-items:center;background:var(--card);border-radius:18px;padding:18px;margin:36px 0}
+.appbox img{width:64px;height:64px;border-radius:14px}.appbox p{margin:0 0 8px}
+figure{margin:24px 0}figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+@media (max-width:760px){.hero,.story,.price{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}nav a.hide-s{display:none}.hero{padding-top:10px}}
+.lang{border:1.5px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink)!important;font-weight:600}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo visualizar un teseracto (sin volverte loco)", "description": "Un método paso a paso para imaginar el hipercubo de cuatro dimensiones: constrúyelo desde un punto, cuenta sus partes y mira cómo un cubo se convierte en el otro.", "inLanguage": "es", "datePublished": "2026-12-03", "author": {"@type": "Person", "name": "Javier Gonzalez"}}</script>
+</head><body>
+<div class="wrap"><header class="top">
+<a class="brand" href="../index.html"><img src="../../assets/icon-1024.png" alt="">Hinton Method</a>
+<nav><a href="../index.html#how" class="hide-s">Cómo funciona</a><a href="../learn/index.html">Aprende</a><a href="https://apps.apple.com/es/app/id6826520635" class="hide-s">Descargar</a><a class="lang" href="../../learn/how-to-visualize-a-tesseract.html" hreflang="en" lang="en" title="Read in English">EN</a></nav>
+</header></div>
+<article>
+<p class="kicker">Cuarta dimensión · 6 min de lectura</p>
+<h1>Cómo visualizar un teseracto (sin volverte loco)</h1>
+<p class="lede">No puedes ver cuatro dimensiones. Pero sí puedes construir un modelo mental fiable del teseracto, igual que entiendes un cubo a partir de un dibujo plano.</p>
+<h2>Paso 1: constrúyelo arrastrando</h2>
+<p>Toma un punto y arrástralo: obtienes un segmento. Arrastra el segmento en ángulo recto: un cuadrado. Arrastra el cuadrado en ángulo recto: un cubo. El teseracto es lo que sale al arrastrar el cubo en una cuarta dirección, perpendicular a las tres nuestras.</p>
+<p>Cada arrastre duplica los vértices y añade aristas: la copia vieja, la copia nueva y una arista que une cada vértice viejo con su gemelo nuevo.</p>
+<table><tr><th>Figura</th><th>Vértices</th><th>Aristas</th><th>Cuadrados</th><th>Cubos</th></tr>
+<tr><td>Cuadrado (2D)</td><td>4</td><td>4</td><td>1</td><td>–</td></tr>
+<tr><td>Cubo (3D)</td><td>8</td><td>12</td><td>6</td><td>1</td></tr>
+<tr><td>Teseracto (4D)</td><td>16</td><td>32</td><td>24</td><td>8</td></tr></table>
+<div class="rule"><b>La idea clave</b>Aristas de la figura siguiente = 2 × (aristas de la anterior) + (vértices de la anterior). Para el teseracto: 2 × 12 + 8 = 32.</div>
+<p><b>Compruébalo:</b> para el cubo sale 2 × 4 + 4 = 12 aristas, que es correcto. La regla funciona en cada paso.</p>
+<h2>Paso 2: lee el dibujo famoso</h2>
+<p>La imagen habitual, un cubo pequeño dentro de uno grande con los vértices unidos, es una sombra: una proyección del teseracto sobre el papel, igual que el dibujo de un cubo es una proyección sobre el papel. Los cubos interior y exterior son la «copia vieja» y la «copia nueva». Las ocho líneas inclinadas son las aristas que van en la cuarta dirección.</p>
+<p>Cuenta los cubos escondidos: el interior, el exterior y seis aplastados entre ambos, uno en cada cara. Son ocho, como dice la tabla.</p>
+<figure><img src="../../assets/shot-hyper-es.jpg" alt="Proyección de un teseracto en Hinton Method, con un control para girarlo en el plano XW" style="max-width:320px;border-radius:18px"><figcaption>La proyección en Hinton Method. Mueve el control y el cubo interior crece hasta convertirse en el exterior.</figcaption></figure>
+<h2>Paso 3: gíralo</h2>
+<p>Cuando un teseracto gira en un plano que incluye la cuarta dirección, el cubo interior se hincha y el exterior se encoge hasta que intercambian sus puestos. Nada se rompe ni atraviesa nada: solo lo parece en la sombra. Ver ese intercambio unas cuantas veces es lo que hace que el modelo «encaje».</p>
+<h2>Paso 4: apréndelo celda a celda (el truco de Hinton)</h2>
+<p>En 1888, Charles Howard Hinton no intentó <i>ver</i> el hipercubo entero de golpe. Dio a cada parte un color y un nombre, memorizó cómo encajaban las celdas cúbicas y practicó a girarlas mentalmente. Al principio es lento y luego sorprendentemente natural, como aprender una ciudad por sus calles en lugar de por el mapa.</p>
+<div class="appbox"><img src="../../assets/icon-1024.png" alt=""><div><p><b>Entrena esto en Hinton Method.</b> Un juego de puzles geométricos que te lleva del plano al 3D y a la cuarta dimensión, en sesiones de tres minutos. 16 niveles gratis, sin cuenta y sin conexión.</p><a class="btn" href="https://apps.apple.com/es/app/id6826520635"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.9zM14.1 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>Descárgala en el App Store</a></div></div></article>
+<div class="wrap"><footer>
+<p><a href="../learn/index.html">Aprende</a><a href="../support.html">Soporte</a><a href="../privacy.html">Privacidad</a><a href="../press.html">Prensa</a><a href="https://hinton-method.vercel.app/es">Jugar en el navegador</a><a href="../../learn/how-to-visualize-a-tesseract.html" lang="en">English</a></p>
+<p>© 2026 Javier Gonzalez. Hinton Method es una app independiente, inspirada en la obra de Charles Howard Hinton (1853–1907). Apple y App Store son marcas de Apple Inc.</p>
+</footer></div>
+</body></html>
