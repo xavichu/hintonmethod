@@ -15,7 +15,7 @@ OUT = ROOT / "docs"  # GitHub Pages publica desde /docs
 CONFIG = {
     "base": "https://xavichu.github.io/hintonmethod/",
     "app_id": "6826520635",
-    "pt": "",            # proveedor de App Store Connect (provider.providerId); vacío = enlace sin campaña
+    "pt": "129671301",            # proveedor de App Store Connect (provider.providerId); vacío = enlace sin campaña
     "goatcounter": "",   # p. ej. "hintonmethod" → https://hintonmethod.goatcounter.com
     "support": "appsupportxav@gmail.com",
     "app_privacy": "https://hinton-method.vercel.app/privacy.html",
