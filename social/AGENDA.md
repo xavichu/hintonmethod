@@ -1,0 +1,83 @@
+# Agenda de redes · Hinton Method
+
+Cuenta de TikTok: **@hintonmethod**. Publicación diaria a las 19:37 (Madrid).
+
+## Reglas
+- Solo se publica lo que está en estado **APROBADO**. Los textos aprobados se publican tal cual.
+- Al publicar, el estado pasa a **PUBLICADO (fecha, hora)** y se añade una línea al registro.
+- TikTok solo deja editar una vez la descripción de un vídeo publicado.
+- Los vídeos se generan con `social/tools/puzzles.py` (cada respuesta se comprueba con código) y `social/tools/audio_daily.py`.
+- Si TikTok pide iniciar sesión, captcha o código, no se publica: se avisa a Javier.
+
+## Publicado
+### 2026-12-04 · Lanzamiento
+- Archivo: `social/tiktok/00-launch.mp4`
+- Estado: PUBLICADO (2026-12-04, 14:27)
+
+## Tanda 1 (5–11 dic)
+
+### 2026-12-05 · #1 turned-or-mirrored
+- Archivo: `social/tiktok/01-turned-or-mirrored.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Turned or mirrored? 90% of people pick a mirror image. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry
+```
+
+### 2026-12-06 · #2 half-turn
+- Archivo: `social/tiktok/02-half-turn.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Can you turn it half a turn in your head? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry
+```
+
+### 2026-12-07 · #3 cube-net
+- Archivo: `social/tiktok/03-cube-net.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Only one of these is NOT a cube net. Which? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #cube #maths
+```
+
+### 2026-12-08 · #4 opposite-face
+- Archivo: `social/tiktok/04-opposite-face.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Fold this cube in your head: what is opposite A? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #cube
+```
+
+### 2026-12-09 · #5 tesseract-edges
+- Archivo: `social/tiktok/05-tesseract-edges.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+A square has 4 edges, a cube 12. What about the 4D tesseract? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension
+```
+
+### 2026-12-10 · #6 hidden-cubes
+- Archivo: `social/tiktok/06-hidden-cubes.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Most people see only 2 cubes here. Look again 👀 Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #illusion
+```
+
+### 2026-12-11 · #7 tesseract-corners
+- Archivo: `social/tiktok/07-tesseract-corners.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Continue the pattern into the fourth dimension. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #pattern
+```
+
+## Registro
+- 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
