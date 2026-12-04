@@ -9,6 +9,10 @@ Cuenta de TikTok: **@hintonmethod**. Publicación diaria a las 19:37 (Madrid).
 - Los vídeos se generan con `social/tools/puzzles.py` (cada respuesta se comprueba con código) y `social/tools/audio_daily.py`.
 - Si TikTok pide iniciar sesión, captcha o código, no se publica: se avisa a Javier.
 
+## Línea de contenidos (decisión de Javier, 4 dic)
+- A partir de la tanda 2: retos **más complejos**, preferentemente de **3D y 4D** (giros de cubos, vistas y secciones, desarrollos, el teseracto: celdas, caras, giros por la cuarta dimensión, su desarrollo en cruz).
+- Formato: pregunta con 4 opciones → «Pause and think…» → respuesta en verde → regla. Inglés. Cada respuesta se comprueba con código antes de renderizar.
+
 ## Publicado
 ### 2026-12-04 · Lanzamiento
 - Archivo: `social/tiktok/00-launch.mp4`
@@ -18,7 +22,7 @@ Cuenta de TikTok: **@hintonmethod**. Publicación diaria a las 19:37 (Madrid).
 
 ### 2026-12-05 · #1 turned-or-mirrored
 - Archivo: `social/tiktok/01-turned-or-mirrored.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -27,7 +31,7 @@ Turned or mirrored? 90% of people pick a mirror image. Comment your answer befor
 
 ### 2026-12-06 · #2 half-turn
 - Archivo: `social/tiktok/02-half-turn.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -36,7 +40,7 @@ Can you turn it half a turn in your head? Comment your answer before the reveal 
 
 ### 2026-12-07 · #3 cube-net
 - Archivo: `social/tiktok/03-cube-net.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -45,7 +49,7 @@ Only one of these is NOT a cube net. Which? Comment your answer before the revea
 
 ### 2026-12-08 · #4 opposite-face
 - Archivo: `social/tiktok/04-opposite-face.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -54,7 +58,7 @@ Fold this cube in your head: what is opposite A? Comment your answer before the 
 
 ### 2026-12-09 · #5 tesseract-edges
 - Archivo: `social/tiktok/05-tesseract-edges.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -63,7 +67,7 @@ A square has 4 edges, a cube 12. What about the 4D tesseract? Comment your answe
 
 ### 2026-12-10 · #6 hidden-cubes
 - Archivo: `social/tiktok/06-hidden-cubes.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -72,7 +76,7 @@ Most people see only 2 cubes here. Look again 👀 Comment your answer before th
 
 ### 2026-12-11 · #7 tesseract-corners
 - Archivo: `social/tiktok/07-tesseract-corners.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -81,3 +85,4 @@ Continue the pattern into the fourth dimension. Comment your answer before the r
 
 ## Registro
 - 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
+- 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
