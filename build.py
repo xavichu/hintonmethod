@@ -98,6 +98,7 @@ def page(lang, path, title, desc, body, alt_path, extra_head=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url_of(lang, path))}">{alts}
+<meta name="msvalidate.01" content="9B3D9525C2AD9A3EFCC7F4434F40CC27">
 <meta name="apple-itunes-app" content="app-id={CONFIG['app_id']}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Hinton Method">
 <meta property="og:locale" content="{'es_ES' if lang == 'es' else 'en_US'}">
@@ -163,6 +164,8 @@ with zipfile.ZipFile(OUT / "assets/hinton-method-press-kit.zip", "w", zipfile.ZI
 
 # verificación de buscadores (no van al sitemap)
 VERIFY = {"google4e8c6391d0ae7235.html": "google-site-verification: google4e8c6391d0ae7235.html"}
+INDEXNOW_KEY = "c9422ff95ab21b9dba9572f1238b490d"   # clave pública de IndexNow (fichero en la web)
+(OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
 for name, body in VERIFY.items():
     (OUT / name).write_text(body, encoding="utf-8")
 

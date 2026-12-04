@@ -1,0 +1,29 @@
+name: IndexNow
+# Avisa a Bing y otros buscadores (IndexNow) cuando cambia la web publicada en docs/.
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**']
+  workflow_dispatch:
+concurrency: { group: indexnow, cancel-in-progress: true }
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar a que GitHub Pages publique
+        run: sleep 120
+      - name: Enviar URLs del sitemap a IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          base = "https://xavichu.github.io/hintonmethod/"
+          key = "c9422ff95ab21b9dba9572f1238b490d"
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("docs/sitemap.xml").read())
+          body = json.dumps({"host": "xavichu.github.io", "key": key,
+                             "keyLocation": base + key + ".txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow:", r.status, len(urls), "URLs")
+          PY
