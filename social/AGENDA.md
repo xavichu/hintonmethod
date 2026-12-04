@@ -12,6 +12,7 @@ Cuenta de TikTok: **@hintonmethod**. Publicación diaria a las 19:37 (Madrid).
 ## Línea de contenidos (decisión de Javier, 4 dic)
 - A partir de la tanda 2: retos **más complejos**, preferentemente de **3D y 4D** (giros de cubos, vistas y secciones, desarrollos, el teseracto: celdas, caras, giros por la cuarta dimensión, su desarrollo en cruz).
 - Javier (4 dic): los vídeos con **movimientos reales del teseracto** son más interesantes → en cada tanda, al menos 3 de 7 deben ser animaciones 4D reales con `social/tools/tesseract_video.py` (rotación 4D calculada y proyectada fotograma a fotograma), variando planos de giro, colores resaltados y textos.
+- Ritmo (decidido por Claude con permiso de Javier, 4 dic): **un vídeo al día a las 19:37**, sin saltarse días; la constancia pesa más que el volumen. Revisar a las 2–3 semanas con las estadísticas de TikTok Studio; si los vídeos 4D destacan, más animaciones.
 - Formato de los retos: pregunta con 4 opciones → «Pause and think…» → respuesta en verde → regla. Inglés. Cada respuesta se comprueba con código antes de renderizar.
 
 ## Publicado
@@ -84,10 +85,10 @@ Most people see only 2 cubes here. Look again 👀 Comment your answer before th
 Continue the pattern into the fourth dimension. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #pattern
 ```
 
-## Vídeos sueltos
-### Sin fecha · «The fourth dimension» (teseracto girando de verdad)
+## Vídeos sueltos (se publican en la franja de las 19:37 de su fecha)
+### 2026-12-04 · «The fourth dimension» (teseracto girando de verdad)
 - Archivo: `social/tiktok/extra-tesseract-turn.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-04)
 - Texto:
 
 ```
@@ -95,5 +96,6 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 ```
 
 ## Registro
+- 2026-12-04: Javier aprueba el vídeo del teseracto girando y deja el ritmo en manos de Claude: uno al día a las 19:37; el del teseracto sale hoy.
 - 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
 - 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
