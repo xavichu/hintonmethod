@@ -1,6 +1,6 @@
 # Agenda de redes · Hinton Method
 
-Cuenta de TikTok: **@hintonmethod**. Publicación diaria a las 19:37 (Madrid).
+Cuentas: TikTok **@hintonmethod** · YouTube **@HintonMethod** (Shorts). Publicación diaria a las 19:37 (Madrid) en ambas redes.
 
 ## Reglas
 - Solo se publica lo que está en estado **APROBADO**. Los textos aprobados se publican tal cual.
@@ -96,6 +96,7 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 ```
 
 ## Registro
+- 2026-12-04: canal de YouTube @HintonMethod creado (descripción, enlace `ct=perfil-youtube`, icono). Javier autoriza publicar también en YouTube Shorts todo lo aprobado.
 - 2026-12-04: Javier aprueba el vídeo del teseracto girando y deja el ritmo en manos de Claude: uno al día a las 19:37; el del teseracto sale hoy.
 - 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
 - 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
