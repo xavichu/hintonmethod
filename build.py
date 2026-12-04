@@ -161,7 +161,12 @@ with zipfile.ZipFile(OUT / "assets/hinton-method-press-kit.zip", "w", zipfile.ZI
         if f.name.startswith(("icon-1024", "shot-", "og")):
             z.write(f, f.name)
 
-pages = sorted(p.relative_to(OUT).as_posix() for p in OUT.rglob("*.html"))
+# verificación de buscadores (no van al sitemap)
+VERIFY = {"google4e8c6391d0ae7235.html": "google-site-verification: google4e8c6391d0ae7235.html"}
+for name, body in VERIFY.items():
+    (OUT / name).write_text(body, encoding="utf-8")
+
+pages = sorted(p.relative_to(OUT).as_posix() for p in OUT.rglob("*.html") if p.name not in VERIFY)
 urls = "".join(f"<url><loc>{CONFIG['base']}{p.replace('index.html', '')}</loc><lastmod>{TODAY}</lastmod></url>" for p in pages)
 (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CONFIG['base']}sitemap.xml\n")
