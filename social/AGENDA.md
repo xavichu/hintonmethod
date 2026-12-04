@@ -88,7 +88,7 @@ Continue the pattern into the fourth dimension. Comment your answer before the r
 ## Vídeos sueltos (se publican en la franja de las 19:37 de su fecha)
 ### 2026-12-04 · «The fourth dimension» (teseracto girando de verdad)
 - Archivo: `social/tiktok/extra-tesseract-turn.mp4`
-- Estado: APROBADO (2026-12-04)
+- Estado: PUBLICADO (2026-12-04, 19:50 TikTok / 20:02 YouTube; TikTok/YouTube) — YouTube: https://youtube.com/shorts/OtFW09jAVPs
 - Texto:
 
 ```
@@ -100,3 +100,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-04: Javier aprueba el vídeo del teseracto girando y deja el ritmo en manos de Claude: uno al día a las 19:37; el del teseracto sale hoy.
 - 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
 - 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
+- 2026-12-04 (tarea diaria): «The fourth dimension» publicado en TikTok (@hintonmethod, en revisión al publicar) y en YouTube Shorts (@HintonMethod, público, OtFW09jAVPs). Subidas lentas en ambas (YouTube se quedó parada unos minutos y luego terminó). Comentarios: ninguno nuevo en TikTok ni en YouTube.
