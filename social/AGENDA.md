@@ -24,7 +24,7 @@ Cuentas: TikTok **@hintonmethod** · YouTube **@HintonMethod** (Shorts). Publica
 
 ### 2026-12-05 · #1 turned-or-mirrored
 - Archivo: `social/tiktok/01-turned-or-mirrored.mp4`
-- Estado: APROBADO (2026-12-04)
+- Estado: PUBLICADO (2026-12-05, 19:39 TikTok / 19:43 YouTube; TikTok/YouTube) — YouTube: https://youtube.com/shorts/uX2FHX3_SEU
 - Texto:
 
 ```
@@ -101,3 +101,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-04: lanzamiento publicado en TikTok. Tanda 1 preparada y enviada a Javier para aprobar.
 - 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
 - 2026-12-04 (tarea diaria): «The fourth dimension» publicado en TikTok (@hintonmethod, en revisión al publicar) y en YouTube Shorts (@HintonMethod, público, OtFW09jAVPs). Subidas lentas en ambas (YouTube se quedó parada unos minutos y luego terminó). Comentarios: ninguno nuevo en TikTok ni en YouTube.
+- 2026-12-05 (tarea diaria): #1 «Turned or mirrored?» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, uX2FHX3_SEU). Subidas sin incidencias. Comentarios: ninguno en TikTok ni en YouTube.
