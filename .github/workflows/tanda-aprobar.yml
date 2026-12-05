@@ -30,7 +30,7 @@ jobs:
           if not n:
               print('Este PR no tenía vídeos pendientes'); raise SystemExit
           s = s.replace(pend, f'APROBADO ({hoy}, PR #{pr})')
-          linea = f'- {hoy}: {quien} aprueba {n} vídeos al fusionar el PR #{pr}.'
+          linea = f'- {hoy}: {quien} aprueba {n} vídeo{"s" if n > 1 else ""} al fusionar el PR #{pr}.'
           s = s.rstrip('\n') + '\n' + linea + '\n'
           open(p, 'w', encoding='utf-8').write(s)
           print(linea)
