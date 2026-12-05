@@ -86,6 +86,17 @@ Most people see only 2 cubes here. Look again 👀 Comment your answer before th
 Continue the pattern into the fourth dimension. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #pattern
 ```
 
+## Tanda 99 (prueba del sistema, no fusionar)
+
+### 2099-01-01 · #99 half-turn
+- Archivo: `social/tiktok/99-half-turn.mp4`
+- Estado: PENDIENTE DE APROBACIÓN (PR #1)
+- Texto:
+
+```
+Can you turn it half a turn in your head? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry
+```
+
 ## Vídeos sueltos (se publican en la franja de las 19:37 de su fecha)
 ### 2026-12-04 · «The fourth dimension» (teseracto girando de verdad)
 - Archivo: `social/tiktok/extra-tesseract-turn.mp4`
