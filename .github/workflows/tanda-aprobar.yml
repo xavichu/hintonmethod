@@ -1,0 +1,46 @@
+name: Tanda · aprobar al fusionar
+# Fusionar el PR de una tanda es la aprobación de Javier: los vídeos «PENDIENTE DE APROBACIÓN (PR #N)»
+# pasan a «APROBADO (fecha, PR #N)» en social/AGENDA.md y la tarea diaria ya puede publicarlos.
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+concurrency: { group: agenda-main, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  aprobar:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Marcar como aprobados
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          QUIEN: ${{ github.event.pull_request.merged_by.login }}
+        run: |
+          python3 - <<'PY'
+          import os, re, datetime, zoneinfo
+          pr, quien = os.environ['PR'], os.environ['QUIEN']
+          hoy = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Madrid')).date().isoformat()
+          p = 'social/AGENDA.md'; s = open(p, encoding='utf-8').read()
+          pend = f'PENDIENTE DE APROBACIÓN (PR #{pr})'
+          n = s.count(pend)
+          if not n:
+              print('Este PR no tenía vídeos pendientes'); raise SystemExit
+          s = s.replace(pend, f'APROBADO ({hoy}, PR #{pr})')
+          linea = f'- {hoy}: {quien} aprueba {n} vídeos al fusionar el PR #{pr}.'
+          s = s.rstrip('\n') + '\n' + linea + '\n'
+          open(p, 'w', encoding='utf-8').write(s)
+          print(linea)
+          PY
+      - name: Guardar en main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add social/AGENDA.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Agenda: tanda aprobada al fusionar el PR #${{ github.event.pull_request.number }}"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

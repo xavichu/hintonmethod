@@ -1,0 +1,73 @@
+name: Tanda · renderizar vídeos
+# Cuando un PR añade o cambia una tanda (social/tandas/*.json) o los generadores, renderiza los vídeos,
+# los sube al mismo PR y deja un comentario con la vista previa de cada uno para que Javier los apruebe.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths: ['social/tandas/*.json', 'social/tools/**']
+  workflow_dispatch:
+    inputs:
+      tanda: { description: 'Archivo de la tanda (p. ej. social/tandas/tanda-02.json)', required: true }
+concurrency: { group: 'tanda-${{ github.head_ref || github.ref }}', cancel-in-progress: true }
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  render:
+    # Solo PRs de ramas de este repositorio (un fork no puede recibir commits).
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref }}
+          fetch-depth: 0
+      - name: Instalar ffmpeg, fuentes y Python
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter
+          pip install --quiet pillow numpy scipy
+      - name: Elegir tandas
+        id: pick
+        env:
+          INPUT_TANDA: ${{ inputs.tanda }}
+          BASE: ${{ github.base_ref }}
+        run: |
+          if [ -n "$INPUT_TANDA" ]; then files="$INPUT_TANDA"
+          else files=$(git diff --name-only "origin/$BASE...HEAD" -- 'social/tandas/*.json'); fi
+          echo "Tandas: $files"
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
+      - name: Renderizar y comprobar
+        if: steps.pick.outputs.files != ''
+        env:
+          PREVIEW_REF: ${{ github.head_ref || github.ref_name }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir -p social/tandas/out && : > social/tandas/out/pr.md
+          for f in ${{ steps.pick.outputs.files }}; do
+            python3 social/tools/tanda.py "$f" ${PR:+--pr $PR}
+            cat social/tandas/out/resumen.md >> social/tandas/out/pr.md
+          done
+      - name: Subir los vídeos al PR
+        if: steps.pick.outputs.files != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add social/tiktok social/tandas/previews social/AGENDA.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Tanda: vídeos renderizados y vista previa"
+          git push -q origin "HEAD:${{ github.head_ref || github.ref_name }}"
+      - name: Comentar la vista previa en el PR
+        if: steps.pick.outputs.files != '' && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments?per_page=100" \
+               --jq '[.[] | select(.body | startswith("<!-- tanda-preview -->"))][0].id // empty')
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@social/tandas/out/pr.md > /dev/null
+          else
+            gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@social/tandas/out/pr.md > /dev/null
+          fi

@@ -8,6 +8,7 @@ Cuentas: TikTok **@hintonmethod** · YouTube **@HintonMethod** (Shorts). Publica
 - TikTok solo deja editar una vez la descripción de un vídeo publicado.
 - Los vídeos se generan con `social/tools/puzzles.py` (cada respuesta se comprueba con código) y `social/tools/audio_daily.py`.
 - Si TikTok pide iniciar sesión, captcha o código, no se publica: se avisa a Javier.
+- Tandas nuevas (desde la tanda 2): llegan como pull request con la tanda en `social/tandas/tanda-NN.json`. GitHub Actions renderiza los vídeos, los añade aquí como «PENDIENTE DE APROBACIÓN (PR #N)» y comenta la vista previa en el PR. **Fusionar el PR = aprobar**: pasan a «APROBADO» solos. Ver `social/tools/tanda.py`.
 
 ## Línea de contenidos (decisión de Javier, 4 dic)
 - A partir de la tanda 2: retos **más complejos**, preferentemente de **3D y 4D** (giros de cubos, vistas y secciones, desarrollos, el teseracto: celdas, caras, giros por la cuarta dimensión, su desarrollo en cruz).
