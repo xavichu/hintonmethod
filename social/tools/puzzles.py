@@ -118,16 +118,17 @@ TAGS = '#puzzle #brainteaser #spatialreasoning #iqtest #geometry'
 CTA_POST = 'Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad).'
 PUZZLES = {}
 
-def puzzle(slug, n, question, figure, options, correct, why, rule, post_hook, extra_tags='', opt_h=250):
+def puzzle(slug, n, question, figure, options, correct, why, rule, post_hook, extra_tags='', opt_h=250, answer_figure=None, q_size=72):
     assert 0 <= correct < 4
     OPT_H['h'] = opt_h
-    q = [(T(question, 72), 0.1, 30)]
+    q = [(T(question, q_size), 0.1, 30)]
     if figure is not None:
         q.append((figure, 0.5, 34))
     q += [(grid(options), 0.9, 24), (T('Pause and think…', 46, MUTED, False), 1.6, 0)]
     a = [(T(f'Answer: {"ABCD"[correct]}', 92, GREEN), 0.0, 30)]
-    if figure is not None:
-        a.append((figure, 0.0, 34))
+    fa = answer_figure if answer_figure is not None else figure
+    if fa is not None:
+        a.append((fa, 0.0, 34))
     a += [(grid(options, correct), 0.2, 24), (T(why, 50, INK, False), 0.6, 0)]
     PUZZLES[slug] = dict(tag=f'=DAILY PUZZLE #{n}', scenes=[(6.5, q), (5.5, a), (5.0, [(render_box(rule, 58), 0.0, 0)])],
                          post=f'{post_hook} Comment your answer before the reveal 👇 {CTA_POST} {TAGS} {extra_tags}'.strip())
@@ -210,6 +211,156 @@ puzzle('tesseract-corners', 7, 'Square: 4 corners. Cube: 8. Tesseract: ?', tesse
        'Each new dimension copies the shape: twice the corners.',
        [('THE PATTERN', AMBER, True), ('2 → 4 → 8 → 16', INK, True), ('Every dimension doubles the corners.', AMBER, True)],
        'Continue the pattern into the fourth dimension.', '#tesseract #fourthdimension #pattern', opt_h=180)
+
+# ------------------------------------------------------------- tanda 2: secciones y caras (3D y 4D)
+import math
+import numpy as np
+
+def cube_graph(n):
+    """Vértices {−1,1}^n y aristas (pares que difieren en una coordenada)."""
+    Vn = [tuple(v) for v in itertools.product([-1, 1], repeat=n)]
+    En = [(i, j) for i in range(len(Vn)) for j in range(i + 1, len(Vn)) if sum(a != b for a, b in zip(Vn[i], Vn[j])) == 1]
+    return Vn, En
+
+def section(n, c):
+    """Puntos donde el hiperplano x1+…+xn = c corta el n-cubo [−1,1]^n (vértices incluidos)."""
+    Vn, En = cube_graph(n)
+    pts = {v for v in Vn if sum(v) == c}
+    for i, j in En:
+        a, b = sum(Vn[i]), sum(Vn[j])
+        if (a - c) * (b - c) < 0:
+            t = (c - a) / (b - a)
+            pts.add(tuple(round(p + t * (q - p), 9) for p, q in zip(Vn[i], Vn[j])))
+    return sorted(pts)
+
+def dists(pts):
+    P = np.array(pts, float)
+    return sorted(round(float(np.linalg.norm(P[i] - P[j])), 6) for i in range(len(P)) for j in range(i + 1, len(P)))
+
+# cubo cortado por el centro, perpendicular a la diagonal larga → hexágono regular
+hexa = section(3, 0)
+assert len(hexa) == 6
+dh = dists(hexa)
+assert dh.count(dh[0]) == 6 and all(abs(np.linalg.norm(p) - math.sqrt(2)) < 1e-9 for p in hexa)   # 6 lados iguales, todos a la misma distancia del centro
+assert len(section(3, 2.5)) == 3                       # cerca de una esquina: triángulo
+assert len(section(2, 0)) == 2                         # cuadrado: un segmento
+# teseracto cortado igual → octaedro regular: 6 vértices, 12 aristas iguales, 3 pares opuestos
+octa = section(4, 0)
+assert len(octa) == 6 and all(sum(p) == 0 for p in octa)
+do = dists(octa)
+assert do.count(min(do)) == 12 and do.count(max(do)) == 3 and len(set(do)) == 2
+# caras cuadradas del teseracto: grupos de 4 vértices con 2 ejes libres
+V4, E4 = cube_graph(4)
+squares = {(ax, tuple(v[k] for k in range(4) if k not in ax)) for ax in itertools.combinations(range(4), 2) for v in V4}
+assert len(squares) == 24
+cells = {(k, s) for k in range(4) for s in (-1, 1)}
+assert len(cells) == 8
+for ax, fixed in squares:      # cada cuadrado lo comparten exactamente 2 de los 8 cubos
+    fix = dict(zip([k for k in range(4) if k not in ax], fixed))
+    assert sum(1 for k, sg in cells if k not in ax and fix[k] == sg) == 2
+assert 8 * 6 // 2 == 24
+
+VIEW = None
+def view_matrix(yaw=-0.62, pitch=0.42):
+    cy, sy, cp, sp = math.cos(yaw), math.sin(yaw), math.cos(pitch), math.sin(pitch)
+    Ry = np.array([[cy, 0, sy], [0, 1, 0], [-sy, 0, cy]])
+    Rx = np.array([[1, 0, 0], [0, cp, -sp], [0, sp, cp]])
+    return Rx @ Ry
+
+def wire(verts, edges, size=300, color=TILE, polys=(), lw=6, yaw=-0.62, pitch=0.42, dots=True, extra_lines=()):
+    """Dibujo en alambre (proyección ortogonal) de un sólido 3D. polys: [(puntos3D, rgba)]; extra_lines: [(p, q, rgb, ancho)]."""
+    M = view_matrix(yaw, pitch)
+    P = np.array(verts, float) @ M.T
+    allp = [P] + [np.array(p, float) @ M.T for p, _ in polys]
+    r = max(float(np.abs(a[:, :2]).max()) for a in allp)
+    k = (size / 2 - 14) / r
+    to2 = lambda q: (size / 2 + q[0] * k, size / 2 - q[1] * k)
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im, 'RGBA')
+    order = sorted(edges, key=lambda e: P[e[0]][2] + P[e[1]][2])
+    back = [e for e in order if P[e[0]][2] + P[e[1]][2] < -1e-6]
+    front = [e for e in order if e not in back]
+    for i, j in back:
+        d.line([to2(P[i]), to2(P[j])], fill=color + (150,), width=max(2, lw - 2))
+    for pts, rgba in polys:
+        Q = np.array(pts, float) @ M.T
+        d.polygon([to2(q) for q in Q], fill=rgba, outline=rgba[:3] + (255,))
+    for p, q, rgb, w in extra_lines:
+        d.line([to2(np.array(p) @ M.T), to2(np.array(q) @ M.T)], fill=rgb + (255,), width=w)
+    for i, j in front:
+        d.line([to2(P[i]), to2(P[j])], fill=color + (255,), width=lw)
+    if dots:
+        for q in P:
+            x, y = to2(q); d.ellipse([x - lw, y - lw, x + lw, y + lw], fill=INK + (255,))
+    return im
+
+def ordered_polygon(pts):
+    """Ordena los puntos de un polígono plano alrededor de su centro."""
+    P = np.array(pts, float); c = P.mean(0)
+    nrm = np.cross(P[0] - c, P[1] - c)
+    if np.linalg.norm(nrm) < 1e-9: nrm = np.cross(P[0] - c, P[2] - c)
+    u = (P[0] - c) / np.linalg.norm(P[0] - c); v = np.cross(nrm / np.linalg.norm(nrm), u)
+    return [tuple(p) for p in sorted(P, key=lambda p: math.atan2(np.dot(p - c, v), np.dot(p - c, u)))]
+
+V3, E3 = cube_graph(3)
+def cube_fig(size=300, cut=False, diagonal=True):
+    polys = [(ordered_polygon(hexa), (232, 150, 40, 175))] if cut else []
+    lines = [((-1.15, -1.15, -1.15), (1.15, 1.15, 1.15), GREEN, 6)] if diagonal else []
+    return wire(V3, E3, size, polys=polys, extra_lines=lines, yaw=0.3, pitch=0.35)
+
+def ngon(n, size=150, color=TILE):
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    r = size / 2 - 6; a0 = -math.pi / 2 if n % 2 else -math.pi / 2 + math.pi / n
+    d.polygon([(size / 2 + r * math.cos(a0 + 2 * math.pi * i / n), size / 2 + r * math.sin(a0 + 2 * math.pi * i / n)) for i in range(n)],
+              fill=color + (255,))
+    return im
+
+def solid_opt(name, verts, edges, size=170):
+    fig = wire(verts, edges, size, lw=5, dots=False, yaw=-0.5, pitch=0.35)
+    lab = T(name, 34, INK, False)
+    im = Image.new('RGBA', (max(fig.width, lab.width), fig.height + 6 + lab.height), (0, 0, 0, 0))
+    im.alpha_composite(fig, ((im.width - fig.width) // 2, 0)); im.alpha_composite(lab, ((im.width - lab.width) // 2, fig.height + 6))
+    return im
+
+def hull_edges(pts):
+    """Aristas = pares a la distancia mínima (vale para los sólidos regulares de las opciones)."""
+    P = np.array(pts, float); n = len(P)
+    D = [[np.linalg.norm(P[i] - P[j]) for j in range(n)] for i in range(n)]
+    m = min(D[i][j] for i in range(n) for j in range(i + 1, n))
+    return [(i, j) for i in range(n) for j in range(i + 1, n) if abs(D[i][j] - m) < 1e-6]
+
+OCT = [(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)]
+TET = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+HEXP = [(math.cos(a), h, math.sin(a)) for h in (-0.8, 0.8) for a in [math.pi / 3 * i for i in range(6)]]
+HEXP_E = [(i, (i + 1) % 6) for i in range(6)] + [(6 + i, 6 + (i + 1) % 6) for i in range(6)] + [(i, i + 6) for i in range(6)]
+assert len(hull_edges(OCT)) == 12 and len(hull_edges(TET)) == 6 and len(HEXP_E) == 18
+# las 6 esquinas del corte, vistas en 3D dentro de su hiperplano, son un octaedro (mismas distancias)
+B = np.linalg.qr(np.array([[1, -1, 0, 0], [0, 1, -1, 0], [0, 0, 1, -1]], float).T)[0]     # base ortonormal del hiperplano x+y+z+w=0
+octa3 = np.array(octa, float) @ B
+assert dists(octa3) == do
+
+# 9. Corte de un cubo por el centro
+puzzle('cube-slice', 9, 'Slice this cube through its centre, at right angles to the green line. What shape is the cut?',
+       cube_fig(250), [ngon(3, 130), ngon(4, 130), ngon(5, 130), ngon(6, 130)], 3,
+       'The cut crosses 6 of the 12 edges: a perfect hexagon.',
+       [('THE SURPRISE', AMBER, True), ('Near a corner, the cut is a triangle.', INK, True), ('Through the centre, it’s a hexagon.', AMBER, True)],
+       'Most people say triangle. Slice a cube in your head 🔪', '#cube #3d', opt_h=190, answer_figure=cube_fig(270, cut=True), q_size=64)
+
+# 11. Caras cuadradas del teseracto
+puzzle('tesseract-faces', 11, 'A tesseract is made of 8 cubes. How many square faces does it have?', tesseract(260),
+       [text_opt(x) for x in ('16', '24', '32', '48')], 1,
+       '8 cubes × 6 faces = 48, but each square is shared by 2 cubes.',
+       [('THE TRICK', AMBER, True), ('Count, then remove the double counting:', INK, True), ('48 ÷ 2 = 24 squares', AMBER, True)],
+       '48 is the trap. How many squares does a 4D cube have?', '#tesseract #fourthdimension', opt_h=180, q_size=64)
+
+# 13. Corte de un teseracto por el centro
+puzzle('tesseract-slice', 13, 'This cut of a cube is a hexagon. Cut a tesseract the same way. What 3D shape do you get?',
+       cube_fig(210, cut=True),
+       [solid_opt('Cube', V3, E3), solid_opt('Octahedron', OCT, hull_edges(OCT)),
+        solid_opt('Tetrahedron', TET, hull_edges(TET)), solid_opt('Hexagonal prism', HEXP, HEXP_E)], 1,
+       'The cut passes through 6 corners of the tesseract: an octahedron.',
+       [('THE PATTERN', AMBER, True), ('Square → line · Cube → hexagon', INK, True), ('Tesseract → octahedron', AMBER, True)],
+       'A cube sliced through the middle gives a hexagon. What does a 4D cube give?', '#tesseract #fourthdimension #octahedron',
+       opt_h=250, q_size=60)
 
 vm.BRAND.update(motto='Train this daily, 3 minutes a day.', cta='Search “Hinton Method” on the App Store', prefix='hinton-daily')
 vm.VIDEOS.clear(); vm.VIDEOS.update(PUZZLES)

@@ -86,6 +86,73 @@ Most people see only 2 cubes here. Look again 👀 Comment your answer before th
 Continue the pattern into the fourth dimension. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #pattern
 ```
 
+## Tanda 2 (12–18 dic)
+
+Animaciones 4D (`social/tools/tesseract_anims.py`, cada texto comprobado con asserts sobre las matrices) alternadas con retos 3D/4D (`social/tools/puzzles.py`, respuestas comprobadas con código).
+
+### 2026-12-12 · #8 follow-the-orange-cube (animación 4D)
+- Archivo: `social/tiktok/08-follow-the-orange-cube.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Follow the orange cube 🟧 One quarter turn through the fourth dimension and it becomes the big outer cube. Did you keep track? Comment 👇 Search “Hinton Method” on the App Store (free on iPhone & iPad). #tesseract #fourthdimension #4d #geometry #mindblown
+```
+
+### 2026-12-13 · #9 cube-slice (reto)
+- Archivo: `social/tiktok/09-cube-slice.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+Most people say triangle. Slice a cube in your head 🔪 Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #cube #3d
+```
+
+### 2026-12-14 · #10 two-rotations (animación 4D)
+- Archivo: `social/tiktok/10-two-rotations.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+In 4D a shape can turn in two planes at once, with no axis at all 🤯 Can you picture it? Tell us in the comments 👇 Search “Hinton Method” on the App Store (free on iPhone & iPad). #tesseract #fourthdimension #4d #geometry #mindblown
+```
+
+### 2026-12-15 · #11 tesseract-faces (reto)
+- Archivo: `social/tiktok/11-tesseract-faces.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+48 is the trap. How many squares does a 4D cube have? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension
+```
+
+### 2026-12-16 · #12 flatland-shadow (animación 4D)
+- Archivo: `social/tiktok/12-flatland-shadow.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+A cube’s shadow is a square inside a square. A tesseract’s shadow is a cube inside a cube 🧊 Same turn, one dimension up. Did it click? Comment 👇 Search “Hinton Method” on the App Store (free on iPhone & iPad). #tesseract #fourthdimension #4d #geometry #mindblown #flatland
+```
+
+### 2026-12-17 · #13 tesseract-slice (reto)
+- Archivo: `social/tiktok/13-tesseract-slice.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+A cube sliced through the middle gives a hexagon. What does a 4D cube give? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #octahedron
+```
+
+### 2026-12-18 · #14 tesseract-unfolds (animación 4D)
+- Archivo: `social/tiktok/14-tesseract-unfolds.mp4`
+- Estado: PENDIENTE DE APROBACIÓN
+- Texto:
+
+```
+8 cubes in a cross fold up into a 4D cube 🧊 Salvador Dalí painted this exact net in 1954. Could you fold it in your head? Comment 👇 Search “Hinton Method” on the App Store (free on iPhone & iPad). #tesseract #fourthdimension #4d #geometry #mindblown #dali #art
+```
+
 ## Vídeos sueltos (se publican en la franja de las 19:37 de su fecha)
 ### 2026-12-04 · «The fourth dimension» (teseracto girando de verdad)
 - Archivo: `social/tiktok/extra-tesseract-turn.mp4`
@@ -103,3 +170,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-04: Javier aprueba la tanda 1 y pide retos más complejos de 3D y 4D para las siguientes.
 - 2026-12-04 (tarea diaria): «The fourth dimension» publicado en TikTok (@hintonmethod, en revisión al publicar) y en YouTube Shorts (@HintonMethod, público, OtFW09jAVPs). Subidas lentas en ambas (YouTube se quedó parada unos minutos y luego terminó). Comentarios: ninguno nuevo en TikTok ni en YouTube.
 - 2026-12-05 (tarea diaria): #1 «Turned or mirrored?» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, uX2FHX3_SEU). Subidas sin incidencias. Comentarios: ninguno en TikTok ni en YouTube.
+- 2026-12-06 (tarea semanal): tanda 2 (12–18 dic) preparada: 4 animaciones 4D reales (giro XW siguiendo una celda, doble rotación XW+YZ, analogía cubo/teseracto, la cruz de 8 cubos plegándose) y 3 retos (corte de un cubo → hexágono, 24 caras del teseracto, corte de un teseracto → octaedro). Enviada a Javier para aprobar; nada se publica hasta que la apruebe.
