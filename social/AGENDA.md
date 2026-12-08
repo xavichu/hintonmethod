@@ -92,7 +92,7 @@ Animaciones 4D (`social/tools/tesseract_anims.py`, cada texto comprobado con ass
 
 ### 2026-12-12 · #8 follow-the-orange-cube (animación 4D)
 - Archivo: `social/tiktok/08-follow-the-orange-cube.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -101,7 +101,7 @@ Follow the orange cube 🟧 One quarter turn through the fourth dimension and it
 
 ### 2026-12-13 · #9 cube-slice (reto)
 - Archivo: `social/tiktok/09-cube-slice.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -110,7 +110,7 @@ Most people say triangle. Slice a cube in your head 🔪 Comment your answer bef
 
 ### 2026-12-14 · #10 two-rotations (animación 4D)
 - Archivo: `social/tiktok/10-two-rotations.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -119,7 +119,7 @@ In 4D a shape can turn in two planes at once, with no axis at all 🤯 Can you p
 
 ### 2026-12-15 · #11 tesseract-faces (reto)
 - Archivo: `social/tiktok/11-tesseract-faces.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -128,7 +128,7 @@ In 4D a shape can turn in two planes at once, with no axis at all 🤯 Can you p
 
 ### 2026-12-16 · #12 flatland-shadow (animación 4D)
 - Archivo: `social/tiktok/12-flatland-shadow.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -137,7 +137,7 @@ A cube’s shadow is a square inside a square. A tesseract’s shadow is a cube 
 
 ### 2026-12-17 · #13 tesseract-slice (reto)
 - Archivo: `social/tiktok/13-tesseract-slice.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -146,7 +146,7 @@ A cube sliced through the middle gives a hexagon. What does a 4D cube give? Comm
 
 ### 2026-12-18 · #14 tesseract-unfolds (animación 4D)
 - Archivo: `social/tiktok/14-tesseract-unfolds.mp4`
-- Estado: PENDIENTE DE APROBACIÓN
+- Estado: APROBADO (2026-12-08)
 - Texto:
 
 ```
@@ -171,3 +171,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-04 (tarea diaria): «The fourth dimension» publicado en TikTok (@hintonmethod, en revisión al publicar) y en YouTube Shorts (@HintonMethod, público, OtFW09jAVPs). Subidas lentas en ambas (YouTube se quedó parada unos minutos y luego terminó). Comentarios: ninguno nuevo en TikTok ni en YouTube.
 - 2026-12-05 (tarea diaria): #1 «Turned or mirrored?» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, uX2FHX3_SEU). Subidas sin incidencias. Comentarios: ninguno en TikTok ni en YouTube.
 - 2026-12-06 (tarea semanal): tanda 2 (12–18 dic) preparada: 4 animaciones 4D reales (giro XW siguiendo una celda, doble rotación XW+YZ, analogía cubo/teseracto, la cruz de 8 cubos plegándose) y 3 retos (corte de un cubo → hexágono, 24 caras del teseracto, corte de un teseracto → octaedro). Enviada a Javier para aprobar; nada se publica hasta que la apruebe.
+- 2026-12-08: Javier aprueba la tanda 2 completa (7 vídeos, 12–18 dic).
