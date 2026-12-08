@@ -52,7 +52,7 @@ Only one of these is NOT a cube net. Which? Comment your answer before the revea
 
 ### 2026-12-08 · #4 opposite-face
 - Archivo: `social/tiktok/04-opposite-face.mp4`
-- Estado: APROBADO (2026-12-04)
+- Estado: PUBLICADO (2026-12-08, 22:49 TikTok / 22:51 YouTube; TikTok/YouTube) — YouTube: https://youtube.com/shorts/1bl0V7vBabE
 - Texto:
 
 ```
@@ -172,3 +172,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-05 (tarea diaria): #1 «Turned or mirrored?» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, uX2FHX3_SEU). Subidas sin incidencias. Comentarios: ninguno en TikTok ni en YouTube.
 - 2026-12-06 (tarea semanal): tanda 2 (12–18 dic) preparada: 4 animaciones 4D reales (giro XW siguiendo una celda, doble rotación XW+YZ, analogía cubo/teseracto, la cruz de 8 cubos plegándose) y 3 retos (corte de un cubo → hexágono, 24 caras del teseracto, corte de un teseracto → octaedro). Enviada a Javier para aprobar; nada se publica hasta que la apruebe.
 - 2026-12-08: Javier aprueba la tanda 2 completa (7 vídeos, 12–18 dic).
+- 2026-12-08 (tarea diaria): #4 «Fold this cube in your head» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, 1bl0V7vBabE). Salió tarde (22:49) por la hora de ejecución de la tarea. #2 (6 dic) y #3 (7 dic) siguen APROBADO sin publicar: esos días no hubo publicación. Comentarios: ninguno en TikTok ni en YouTube. En TikTok Studio aparece además un vídeo ajeno a Hinton Method («Cómo pasar de km/h a m/s…», 5 dic, «Solo yo»).
