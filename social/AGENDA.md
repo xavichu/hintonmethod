@@ -61,7 +61,7 @@ Fold this cube in your head: what is opposite A? Comment your answer before the 
 
 ### 2026-12-09 · #5 tesseract-edges
 - Archivo: `social/tiktok/05-tesseract-edges.mp4`
-- Estado: APROBADO (2026-12-04)
+- Estado: PUBLICADO EN YOUTUBE (2026-12-09, 21:15, a mano) — https://youtube.com/shorts/7rnF3DOF0-I · TikTok pendiente (APROBADO)
 - Texto:
 
 ```
@@ -173,3 +173,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-06 (tarea semanal): tanda 2 (12–18 dic) preparada: 4 animaciones 4D reales (giro XW siguiendo una celda, doble rotación XW+YZ, analogía cubo/teseracto, la cruz de 8 cubos plegándose) y 3 retos (corte de un cubo → hexágono, 24 caras del teseracto, corte de un teseracto → octaedro). Enviada a Javier para aprobar; nada se publica hasta que la apruebe.
 - 2026-12-08: Javier aprueba la tanda 2 completa (7 vídeos, 12–18 dic).
 - 2026-12-08 (tarea diaria): #4 «Fold this cube in your head» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, 1bl0V7vBabE). Salió tarde (22:49) por la hora de ejecución de la tarea. #2 (6 dic) y #3 (7 dic) siguen APROBADO sin publicar: esos días no hubo publicación. Comentarios: ninguno en TikTok ni en YouTube. En TikTok Studio aparece además un vídeo ajeno a Hinton Method («Cómo pasar de km/h a m/s…», 5 dic, «Solo yo»).
+- 2026-12-09 (a mano, 21:15): la tarea de las 19:37 no publicó. Causa: en Chrome, TikTok tenía iniciada la cuenta @umbral.tutor (la tarea de UMBRAL y la de Hinton comparten la misma sesión web de TikTok, que solo admite una cuenta). #5 publicado en YouTube Shorts (7rnF3DOF0-I); en TikTok queda pendiente. #2 y #3 siguen sin publicar.
