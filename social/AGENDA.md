@@ -32,7 +32,7 @@ Cuentas: TikTok **@hintonmethod** · YouTube **@HintonMethod** (Shorts). Publica
 Turned or mirrored? 90% of people pick a mirror image. Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry
 ```
 
-### 2026-12-19 · #2 half-turn
+### 2026-12-12 · #2 half-turn
 - Archivo: `social/tiktok/02-half-turn.mp4`
 - Estado: APROBADO (2026-12-04)
 - Texto:
@@ -41,7 +41,7 @@ Turned or mirrored? 90% of people pick a mirror image. Comment your answer befor
 Can you turn it half a turn in your head? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry
 ```
 
-### 2026-12-20 · #3 cube-net
+### 2026-12-19 · #3 cube-net
 - Archivo: `social/tiktok/03-cube-net.mp4`
 - Estado: APROBADO (2026-12-04)
 - Texto:
@@ -90,9 +90,9 @@ Continue the pattern into the fourth dimension. Comment your answer before the r
 
 Animaciones 4D (`social/tools/tesseract_anims.py`, cada texto comprobado con asserts sobre las matrices) alternadas con retos 3D/4D (`social/tools/puzzles.py`, respuestas comprobadas con código).
 
-### 2026-12-12 · #8 follow-the-orange-cube (animación 4D)
+### 2026-12-10 · #8 follow-the-orange-cube (animación 4D)
 - Archivo: `social/tiktok/08-follow-the-orange-cube.mp4`
-- Estado: APROBADO (2026-12-08)
+- Estado: PUBLICADO EN YOUTUBE (2026-12-10, a mano a petición de Javier) — https://youtube.com/shorts/tLD-YbqmvMc · TikTok pendiente (APROBADO)
 - Texto:
 
 ```
@@ -175,3 +175,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-08 (tarea diaria): #4 «Fold this cube in your head» publicado en TikTok (@hintonmethod, «Contenido en revisión» al publicar) y en YouTube Shorts (@HintonMethod, público, 1bl0V7vBabE). Salió tarde (22:49) por la hora de ejecución de la tarea. #2 (6 dic) y #3 (7 dic) siguen APROBADO sin publicar: esos días no hubo publicación. Comentarios: ninguno en TikTok ni en YouTube. En TikTok Studio aparece además un vídeo ajeno a Hinton Method («Cómo pasar de km/h a m/s…», 5 dic, «Solo yo»).
 - 2026-12-09 (a mano, 21:15): la tarea de las 19:37 no publicó. Causa: en Chrome, TikTok tenía iniciada la cuenta @umbral.tutor (la tarea de UMBRAL y la de Hinton comparten la misma sesión web de TikTok, que solo admite una cuenta). #5 publicado en YouTube Shorts (7rnF3DOF0-I); en TikTok queda pendiente. #2 y #3 siguen sin publicar.
 - 2026-12-09: Javier decide seguir con YouTube Shorts; TikTok en pausa. #2 pasa al 19 dic y #3 al 20 dic (no salieron el 6 y el 7). #5 ya está en YouTube.
+- 2026-12-10 (a mano): Javier pide otro vídeo con animación. #8 «Follow the orange cube» publicado en YouTube Shorts (tLD-YbqmvMc), adelantado del 12 dic. Para no dejar huecos: #2 pasa al 12 dic y #3 al 19 dic. #6 sigue programado para hoy a las 19:37.
