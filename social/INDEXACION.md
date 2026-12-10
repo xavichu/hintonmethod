@@ -3,10 +3,7 @@
 Propiedad de Search Console: `https://xavichu.github.io/hintonmethod/` (cuenta de Google de Javier). Cupo: 3 solicitudes al día.
 
 ## Pendientes (por orden)
-- [ ] https://xavichu.github.io/hintonmethod/es/support.html
-- [ ] https://xavichu.github.io/hintonmethod/press.html
-- [ ] https://xavichu.github.io/hintonmethod/privacy.html
-- [ ] https://xavichu.github.io/hintonmethod/support.html
+- (ninguna: todas las páginas del sitemap solicitadas el 2026-12-10)
 
 ## Solicitadas
 - [x] https://xavichu.github.io/hintonmethod/ — 2026-12-04
@@ -21,3 +18,7 @@ Propiedad de Search Console: `https://xavichu.github.io/hintonmethod/` (cuenta d
 - [x] https://xavichu.github.io/hintonmethod/learn/ — 2026-12-09
 - [x] https://xavichu.github.io/hintonmethod/es/press.html — 2026-12-09
 - [x] https://xavichu.github.io/hintonmethod/es/privacy.html — 2026-12-09
+- [x] https://xavichu.github.io/hintonmethod/es/support.html — 2026-12-10
+- [x] https://xavichu.github.io/hintonmethod/press.html — 2026-12-10
+- [x] https://xavichu.github.io/hintonmethod/privacy.html — 2026-12-10
+- [x] https://xavichu.github.io/hintonmethod/support.html — 2026-12-10
