@@ -68,7 +68,7 @@ Fold this cube in your head: what is opposite A? Comment your answer before the 
 A square has 4 edges, a cube 12. What about the 4D tesseract? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension
 ```
 
-### 2026-12-10 · #6 hidden-cubes
+### 2026-12-14 · #6 hidden-cubes
 - Archivo: `social/tiktok/06-hidden-cubes.mp4`
 - Estado: APROBADO (2026-12-04)
 - Texto:
@@ -108,9 +108,9 @@ Follow the orange cube 🟧 One quarter turn through the fourth dimension and it
 Most people say triangle. Slice a cube in your head 🔪 Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #cube #3d
 ```
 
-### 2026-12-14 · #10 two-rotations (animación 4D)
+### 2026-12-11 · #10 two-rotations (animación 4D)
 - Archivo: `social/tiktok/10-two-rotations.mp4`
-- Estado: APROBADO (2026-12-08)
+- Estado: PUBLICADO EN YOUTUBE (2026-12-11, 06:30, a mano a petición de Javier) — https://youtube.com/shorts/OgTQh9zPAnQ · TikTok pendiente (APROBADO)
 - Texto:
 
 ```
@@ -176,3 +176,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-09 (a mano, 21:15): la tarea de las 19:37 no publicó. Causa: en Chrome, TikTok tenía iniciada la cuenta @umbral.tutor (la tarea de UMBRAL y la de Hinton comparten la misma sesión web de TikTok, que solo admite una cuenta). #5 publicado en YouTube Shorts (7rnF3DOF0-I); en TikTok queda pendiente. #2 y #3 siguen sin publicar.
 - 2026-12-09: Javier decide seguir con YouTube Shorts; TikTok en pausa. #2 pasa al 19 dic y #3 al 20 dic (no salieron el 6 y el 7). #5 ya está en YouTube.
 - 2026-12-10 (a mano): Javier pide otro vídeo con animación. #8 «Follow the orange cube» publicado en YouTube Shorts (tLD-YbqmvMc), adelantado del 12 dic. Para no dejar huecos: #2 pasa al 12 dic y #3 al 19 dic. #6 sigue programado para hoy a las 19:37.
+- 2026-12-11 (a mano, 06:30): la tarea de las 19:37 del 10 dic no publicó (#6): Chrome no estaba conectado. Javier pide un vídeo con animación 4D: #10 «Two rotations at once» publicado en YouTube Shorts (OgTQh9zPAnQ), adelantado del 14 dic; recomprimido a 3,4 MB para la subida (límite de 3,8 MB del navegador). #6 pasa al 14 dic. Ojo: en Chrome YouTube estaba en la cuenta de UMBRAL; antes de subir hay que cambiar a hintonmethod@gmail.com › Hinton Method (menú de cuenta › Cambiar de cuenta).
