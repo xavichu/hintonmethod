@@ -34,7 +34,7 @@ Turned or mirrored? 90% of people pick a mirror image. Comment your answer befor
 
 ### 2026-12-12 · #2 half-turn
 - Archivo: `social/tiktok/02-half-turn.mp4`
-- Estado: APROBADO (2026-12-04)
+- Estado: PUBLICADO EN YOUTUBE (2026-12-12, 07:12) — https://youtube.com/shorts/bfqsBXV0yu0 · TikTok en pausa
 - Texto:
 
 ```
@@ -177,3 +177,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-09: Javier decide seguir con YouTube Shorts; TikTok en pausa. #2 pasa al 19 dic y #3 al 20 dic (no salieron el 6 y el 7). #5 ya está en YouTube.
 - 2026-12-10 (a mano): Javier pide otro vídeo con animación. #8 «Follow the orange cube» publicado en YouTube Shorts (tLD-YbqmvMc), adelantado del 12 dic. Para no dejar huecos: #2 pasa al 12 dic y #3 al 19 dic. #6 sigue programado para hoy a las 19:37.
 - 2026-12-11 (a mano, 06:30): la tarea de las 19:37 del 10 dic no publicó (#6): Chrome no estaba conectado. Javier pide un vídeo con animación 4D: #10 «Two rotations at once» publicado en YouTube Shorts (OgTQh9zPAnQ), adelantado del 14 dic; recomprimido a 3,4 MB para la subida (límite de 3,8 MB del navegador). #6 pasa al 14 dic. Ojo: en Chrome YouTube estaba en la cuenta de UMBRAL; antes de subir hay que cambiar a hintonmethod@gmail.com › Hinton Method (menú de cuenta › Cambiar de cuenta).
+- 2026-12-12 (tarea diaria, 07:12): #2 «Can you turn it half a turn in your head?» publicado en YouTube Shorts (@HintonMethod, público, bfqsBXV0yu0). Salió por la mañana porque la tarea se ejecutó a esa hora. Chrome estaba en otra cuenta: se cambió a hintonmethod@gmail.com › Hinton Method con el selector de cuentas. Comentarios sin responder: 2 de @StaySUNNY123 en #4 («D(F)» y «D»), ambos aciertan. Borrador: «Spot on — it's F! In a straight line of three squares, the two ends are always opposite. 🧊»
