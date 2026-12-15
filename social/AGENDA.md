@@ -119,7 +119,7 @@ In 4D a shape can turn in two planes at once, with no axis at all 🤯 Can you p
 
 ### 2026-12-15 · #11 tesseract-faces (reto)
 - Archivo: `social/tiktok/11-tesseract-faces.mp4`
-- Estado: APROBADO (2026-12-08)
+- Estado: PUBLICADO EN YOUTUBE (2026-12-15, 13:28) — https://youtube.com/shorts/YKpRrV7rKtk · TikTok en pausa
 - Texto:
 
 ```
@@ -179,3 +179,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-11 (a mano, 06:30): la tarea de las 19:37 del 10 dic no publicó (#6): Chrome no estaba conectado. Javier pide un vídeo con animación 4D: #10 «Two rotations at once» publicado en YouTube Shorts (OgTQh9zPAnQ), adelantado del 14 dic; recomprimido a 3,4 MB para la subida (límite de 3,8 MB del navegador). #6 pasa al 14 dic. Ojo: en Chrome YouTube estaba en la cuenta de UMBRAL; antes de subir hay que cambiar a hintonmethod@gmail.com › Hinton Method (menú de cuenta › Cambiar de cuenta).
 - 2026-12-12 (tarea diaria, 07:12): #2 «Can you turn it half a turn in your head?» publicado en YouTube Shorts (@HintonMethod, público, bfqsBXV0yu0). Salió por la mañana porque la tarea se ejecutó a esa hora. Chrome estaba en otra cuenta: se cambió a hintonmethod@gmail.com › Hinton Method con el selector de cuentas. Comentarios sin responder: 2 de @StaySUNNY123 en #4 («D(F)» y «D»), ambos aciertan. Borrador: «Spot on — it's F! In a straight line of three squares, the two ends are always opposite. 🧊»
 - 2026-12-12 (tarea diaria, 19:37): nada que publicar. La única entrada de hoy (#2 half-turn) ya salió en YouTube Shorts a las 07:12. No se abrió el navegador.
+- 2026-12-15 (tarea diaria, 13:28): #11 «48 is the trap» publicado en YouTube Shorts (@HintonMethod, público, YKpRrV7rKtk). La ejecución prevista para el 14 dic a las 19:37 arrancó el 15 a las 13:26, así que #6 (14 dic) sigue APROBADO sin publicar; #9 (13 dic) y #7 (11 dic) tampoco constan como publicados. Hay que darles fecha nueva. Comentarios: sin revisar, Chrome se desconectó justo después de publicar. YouTube avisa de que los enlaces de la descripción no se pueden pulsar hasta completar una verificación única del canal.
