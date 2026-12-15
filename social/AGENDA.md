@@ -68,7 +68,7 @@ Fold this cube in your head: what is opposite A? Comment your answer before the 
 A square has 4 edges, a cube 12. What about the 4D tesseract? Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension
 ```
 
-### 2026-12-14 · #6 hidden-cubes
+### 2026-12-20 · #6 hidden-cubes
 - Archivo: `social/tiktok/06-hidden-cubes.mp4`
 - Estado: APROBADO (2026-12-04)
 - Texto:
@@ -77,7 +77,7 @@ A square has 4 edges, a cube 12. What about the 4D tesseract? Comment your answe
 Most people see only 2 cubes here. Look again 👀 Comment your answer before the reveal 👇 Train your spatial thinking 3 minutes a day: search “Hinton Method” on the App Store (free on iPhone & iPad). #puzzle #brainteaser #spatialreasoning #iqtest #geometry #tesseract #fourthdimension #illusion
 ```
 
-### 2026-12-11 · #7 tesseract-corners
+### 2026-12-21 · #7 tesseract-corners
 - Archivo: `social/tiktok/07-tesseract-corners.mp4`
 - Estado: APROBADO (2026-12-04)
 - Texto:
@@ -99,7 +99,7 @@ Animaciones 4D (`social/tools/tesseract_anims.py`, cada texto comprobado con ass
 Follow the orange cube 🟧 One quarter turn through the fourth dimension and it becomes the big outer cube. Did you keep track? Comment 👇 Search “Hinton Method” on the App Store (free on iPhone & iPad). #tesseract #fourthdimension #4d #geometry #mindblown
 ```
 
-### 2026-12-13 · #9 cube-slice (reto)
+### 2026-12-22 · #9 cube-slice (reto)
 - Archivo: `social/tiktok/09-cube-slice.mp4`
 - Estado: APROBADO (2026-12-08)
 - Texto:
@@ -180,3 +180,4 @@ This is what a 4D cube looks like when it turns. 🧊 Watch the small cube becom
 - 2026-12-12 (tarea diaria, 07:12): #2 «Can you turn it half a turn in your head?» publicado en YouTube Shorts (@HintonMethod, público, bfqsBXV0yu0). Salió por la mañana porque la tarea se ejecutó a esa hora. Chrome estaba en otra cuenta: se cambió a hintonmethod@gmail.com › Hinton Method con el selector de cuentas. Comentarios sin responder: 2 de @StaySUNNY123 en #4 («D(F)» y «D»), ambos aciertan. Borrador: «Spot on — it's F! In a straight line of three squares, the two ends are always opposite. 🧊»
 - 2026-12-12 (tarea diaria, 19:37): nada que publicar. La única entrada de hoy (#2 half-turn) ya salió en YouTube Shorts a las 07:12. No se abrió el navegador.
 - 2026-12-15 (tarea diaria, 13:28): #11 «48 is the trap» publicado en YouTube Shorts (@HintonMethod, público, YKpRrV7rKtk). La ejecución prevista para el 14 dic a las 19:37 arrancó el 15 a las 13:26, así que #6 (14 dic) sigue APROBADO sin publicar; #9 (13 dic) y #7 (11 dic) tampoco están en el canal. Hay que darles fecha nueva. Comentarios: Chrome se desconectó al terminar y volvió en otra cuenta, así que se miraron en las páginas públicas, no en Studio (no se verían los retenidos): solo constan 2, en #4, igual que el 12 dic (@StaySUNNY123; el borrador de respuesta está en esa línea). YouTube avisa de que los enlaces de la descripción no se pueden pulsar hasta completar una verificación única del canal.
+- 2026-12-15: Javier da fecha nueva a los atrasados: #6 al 20 dic, #7 al 21 dic y #9 al 22 dic. También decide que la descripción de los Shorts termine en «link in our channel profile» en vez de la URL del App Store (en los Shorts los enlaces no se pueden pulsar); tarea diaria actualizada. La verificación del canal no hace falta mientras solo se publiquen Shorts.
